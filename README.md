@@ -1,3 +1,8 @@
+# holeberry — HiTech Lab Edition
+
+Maintained and optimized by [HiTech Lab](https://github.com/HiTechLabTN/holeberry)
+Source: https://github.com/pedrovieira/Holeberry
+
 <p align="center">
   <img width="1456" height="484" alt="desktop-app-banner" src="Assets/README header.png"/>
 </p>
